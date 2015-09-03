@@ -1,8 +1,9 @@
 # Features
-Selectively pool objects based on prefab type
-Simple and expressive syntax for instantiation and recycling
-Easily pre-instantiate objects to prevent runtime instantiation
-Search and track all spawned/pooled instances in the scene
+* Selectively pool objects based on prefab type
+* Simple and expressive syntax for instantiation and recycling
+* Easily pre-instantiate objects to prevent runtime instantiation
+* Search and track all spawned/pooled instances in the scene
+
 # How to Use
 Normally, when you instantiate and destroy instances of prefabs, you are constantly creating new objects and destroying them at runtime, which can cause runtime garbage collection and occasional framerate drops. ObjectPool can prevent this by pre-instantiating objects for you, which are then re-used instead of being destroyed!
 
