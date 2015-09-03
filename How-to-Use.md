@@ -53,7 +53,8 @@ When you want to recycle the instance, you can just call Recycle() on the compon
             //this.Recycle();
         }
     }
-The Spawn() function returns a reference to the created instance, so if you want to store it or call any additional methods on it, you can do so. Unlike Unity’s Instantiate(), you do not have to cast the return value to a GameObject or Component.
+> The Spawn() function returns a reference to the created instance, so if you want to store it or call any additional methods on it, you can do so. Unlike Unity’s Instantiate(), you do not have to cast the return value to a GameObject or Component.
+
 ### Be Careful With Recycled Objects!
 Now that your objects are being recycled and re-used, you have to be careful, because if your instances have any variables that change, you’ll have to manually reset them every time a new instance gets spawned. You can do this by using Unity’s OnEnable() and OnDisable() functions, which will be called whenever your instance is spawned or recycled.
 
