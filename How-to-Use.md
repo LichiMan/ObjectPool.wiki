@@ -1,3 +1,6 @@
+# ObjectPool
+Created by ChevyRay on September 25th, 2013 at UnityPatterns
+
 # Features
 * Selectively pool objects based on prefab type
 * Simple and expressive syntax for instantiation and recycling
