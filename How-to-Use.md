@@ -1,6 +1,18 @@
 # ObjectPool
 Created by ChevyRay on September 25th, 2013 at UnityPatterns
 
+# ObjectPool Updated to 2.0
+Posted by ChevyRay on August 2nd, 2014
+
+It’s been awhile since my last update, but this is one I’ve been wanting to do for awhile. The ObjectPool tool has been updated to version 2.0, and has some nice new features!
+
+* You can now reference prefabs by GameObject, which was not possible before
+* GameObject now has extension functions in addition to the component ones
+* The initialPoolSize parameter has been added to CreatePool(), and tells it how many objects to pre-instantiate, these will all be initially disabled and waiting to be spawned
+* You can also pre-instantiate prefabs via the inspector by attaching ObjectPool to a GameObject
+* Additional functions have been added for searching/counting instances
+
+
 # Features
 * Selectively pool objects based on prefab type
 * Simple and expressive syntax for instantiation and recycling
